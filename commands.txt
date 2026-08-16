@@ -1,0 +1,3 @@
+python noxen_cli.py insert prospects_casablanca.xlsx to dashboard_noxen.xlsx
+
+python noxen_cli.py sync dashboard_noxen.xlsx
